@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mu'nis Alsharefeen</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+    <header>
+    <img src="images/m2sLogo.png" alt="logo" class="logo" >
+    
+    <!-- FIX: Changed the id to "menu-toggle" to match the JavaScript -->
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+
+    <nav id="nav-menu">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-sci">
+        <a href="https://www.instagram.com/m2s_04?igsh=NHk2azhhdGtxeG9u"><i class='bx bxl-instagram'></i></a>
+        <a href="https://github.com/Mo2ns"><i class='bx bxl-github' ></i></a>
+        <a href="https://www.linkedin.com/in/munis-alsharefeen-78b835347?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app&fbclid=IwZXh0bgNhZW0CMTAAYnJpZBEwbmFWVDJpY293MGtodm11MgEeuN7-7cvXgZDlxF4qym1FgYUkSRAFvkU1YMxlwkyFWhAIkh46AQQCdr0hJJw_aem_WLRXrsg2Gz06dpMryS3kGw"><i class='bx bxl-linkedin' ></i></a>
+    </div>
+    <div class="hero-content">
+        <h1>Hi, I'm <span>Mu'nis</span></h1>
+        <h2>Software Engineer</h2>
+        <p>I create clean, modern, and responsive websites.</p>
+    </div>
+    <div class="hero-image">
+        <img src="images/MyPic.jpg" alt="Your Photo" >
+    </div>
+</section>
+<section class="cards"id="about">
+    <div class="card">
+        <img src="images/about me.avif" alt="" class="card-image">
+       <div class="card-content">
+         <h1 class="card-title">Mu'nis <span style="color: #38bdf8;">Alsharefeen</span> </h1>
+         <p class="card-content">
+            Software Engineering student at Al-Zaytoonah University
+            , completed the second year of study.
+         </p>
+       </div>
+    </div>
+    <div class="card">
+         <img src="images/coding.jpg" alt="" class="card-image">
+       <h1 class="card-title">Coding</h1>
+         <p class="card-content">
+          I have experience in HTML, CSS, Java.
+    </div>
+    
+</section>
+    
+    <script>
+  const menuToggle = document.getElementById("menu-toggle");
+  const navMenu = document.getElementById("nav-menu");
+
+  menuToggle.addEventListener("click", () => {
+    navMenu.classList.toggle("active");
+  });
+</script>
+</body>
+</html>

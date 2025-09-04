@@ -1,0 +1,211 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color: #0f172a;
+    scroll-behavior: smooth;
+}
+header{
+    background-color: #0f172a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    position: relative; /* Keep icon and menu in same layer */
+    z-index: 10;
+    /* position:relative; */
+}
+.logo{
+    height: 100px;
+    width: 100px;
+    cursor: pointer;
+    z-index: 999;
+}
+ul{
+    display: flex;
+    align-items: center;
+    margin-right: 20px;
+}
+li, a{
+    font-weight: 600;
+    font-size: 18px;
+    font-family: 'Poppins', sans-serif;
+    font-style: italic;
+    color: #f8fafc;
+    text-decoration: none;
+    list-style: none;
+    transition: all 0.3s ease-in-out;
+    margin: 0 10px;
+    padding: 5px;
+    border-radius: 6px;
+}
+
+li  a:hover{
+    background: #f4f4f4;
+    color: #000000;
+    letter-spacing: 2px;
+
+}
+.menu-toggle {
+    z-index: 999;
+    display: none;
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+    /* Hide menu by default */
+    #nav-menu {
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background-color: #0f172a;
+        overflow: hidden;
+        max-height: 0;
+        transition: max-height 0.5s ease;
+        z-index: 9;
+    }
+
+    /* Show when active */
+    #nav-menu.active {
+        max-height: 300px; /* Enough for your links */
+    }
+
+    ul {
+        flex-direction: column;
+        padding: 20px 0;
+    }
+
+    li {
+        margin: 15px 0;
+    }
+
+    /* Show hamburger */
+    .menu-toggle {
+        display: block;
+    }
+}
+
+/* Smaller logo for very small screens */
+@media (max-width: 500px) {
+    .logo {
+        width: 150px;
+    }
+}
+
+.hero{
+    height: 85vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    flex-wrap: wrap; /* to stack it on a small secreen */
+}
+.hero h1{
+    color: white;
+    font-size: 3rem;
+}
+.hero h1 span{
+    color: #38bdf8;
+}
+.hero h2 {
+  font-size: 1.5rem;
+  margin: 10px 0;
+  color: #94a3b8;
+}
+.hero p{
+    margin: 20px 0;
+    font-size: 1.2rem;
+    color: #94a3b8;
+}
+.hero-content{
+    max-width: 600px;
+}
+.hero-image{
+     flex: 1;
+     text-align: center;
+     padding: 20px;
+}
+.hero-image img{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    box-shadow:0 0 25px #38bdf8;
+    object-fit: cover;
+    max-width: 100%;
+}
+.hero-sci a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+    margin: 15px 5px;
+    transition: all 0.3s ease;
+}
+.hero-sci a:hover{
+    background: #38bdf8;
+    color: #0f172a;
+    font-size: 30px;
+}
+.cards{
+     display: grid;
+    /* This creates a responsive grid that makes columns of at least 280px */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px; /* Increased gap for better spacing */
+    padding: 40px;
+    background-color: #f8fafc; /* A slightly off-white background helps cards stand out */
+    min-height: 70vh; /* Use min-height to allow the container to grow if content wraps */
+    place-items: center; /* Centers the cards within the grid areas */
+}
+.card{
+    padding: 10px;
+     background-color: white;
+    border-radius: 15px; /* Slightly larger radius */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08); /* A softer, more modern shadow */
+    overflow: hidden; /* Important for keeping content within the rounded corners */
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smoother transition */
+    cursor: pointer; /* Indicates the card is interactive */
+    display: flex; /* Using flexbox for better internal alignment */
+    flex-direction: column;
+    width: 100%; /* Make card fill its grid column */
+    max-width: 320px; /* Optional: constrain max width */
+}
+.card:hover {
+    transform: translateY(-10px); /* Lifts the card up on hover */
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12); /* A more pronounced shadow on hover */
+}
+.card-image {
+   width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 20px auto 10px; /* Center the image and add spacing */
+    
+}
+.card-content {
+    padding: 0 25px; /* Padding for the left and right of the text */
+}
+.card-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #0f172a;
+}
+
+.card-text {
+    font-size: 1rem;
+    color: #334155;
+    line-height: 1.5;
+}
